@@ -90,16 +90,17 @@ german-traffic-sign-recognition-app/
 
 **Mustafa Can Seyhan**
 
-- GitHub: [@mustafa-can-s-tech](https://github.com)
-- Kaggle: [@mustafacanseyhan](https://kaggle.com)
-- Hugging Face: [@mustafa-can-s-tech](https://huggingface.co)
-- Medium: [@seyhanmustafacan16](https://medium.com)
+- GitHub: ([Mustafa Can Seyhan](https://github.com/mustafa-can-s-tech))
+- Kaggle: ([Mustafa Can Seyhan](https://www.kaggle.com/mustafacanseyhan))
+- Hugging Face: ([Mustafa Can Seyhan](https://huggingface.co/mustafa-can-s-tech))
+- Medium: ([Mustafa Can Seyhan](https://medium.com/@seyhanmustafacan16))
+- LinkedIn: ([Mustafa Can Seyhan](https://www.linkedin.com/in/mustafa-can-s-tech))
 
 ---
 
 ## 📄 License
 
-[![License: CC BY-NC-ND 4.0](https://shields.io)](https://creativecommons.org)
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 Copyright © 2026 Mustafa Can Seyhan. All rights reserved.
 
@@ -108,4 +109,4 @@ This project is licensed under the **Creative Commons Attribution-NonCommercial-
 - **NonCommercial:** You may not use the material for commercial purposes.
 - **NoDerivatives:** If you remix, transform, or build upon the material, you may not distribute the modified material.
 
-See the [LICENSE](LICENSE) file or [Creative Commons Legal Code](https://creativecommons.org) for full details.
+See the [LICENSE](LICENSE) file or [Creative Commons Legal Code](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode) for full details.
